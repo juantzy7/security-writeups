@@ -1,5 +1,12 @@
 # Jinja2 double-render in tutorial generation (Arcade)
 
+- **Severity:** Low, hardening (vendor assessment; originally reported High 8.0)
+- **Vulnerability Type:** Server-side template injection via double render, CWE-1336
+- **Platform:** Direct disclosure
+- **Program:** Arcade Security Research Program
+- **Bounty:** No reward, confirmed and fixed
+- **Key Takeaway:** A reviewer merging configuration data is reviewing data, not code. Rendering that data twice silently promotes it into executed Python on the sync machine.
+
 Researcher: Juwan. Reported 2026-12-29 to Arcade security under their Security Research Program. Confirmed and fixed by Arcade, rated low-severity hardening. Published with vendor permission after the fix merged.
 
 ## What happened
